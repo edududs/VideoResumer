@@ -1,0 +1,10 @@
+moviepy>=2.2.1
+openai-whisper>=20250625
+python-dotenv>=1.1.1
+pytubefix>=9.4.1
+tiktoken>=0.7.0
+langchain-core>=0.3.0
+langchain-groq>=0.2.0
+groq>=0.12.0
+
+
